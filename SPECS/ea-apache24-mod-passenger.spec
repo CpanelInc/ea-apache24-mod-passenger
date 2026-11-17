@@ -20,7 +20,7 @@
 
 Summary: Phusion Passenger application server
 Name: ea-apache24-mod-passenger
-Version: 6.2.1
+Version: 6.2.2
 Release: %{release_prefix}%{?dist}.cpanel
 Group: System Environment/Daemons
 # Passenger code uses MIT license.
@@ -385,6 +385,9 @@ rm -rf %{buildroot}
 %doc /opt/cpanel/ea-apache24/root/usr/share/doc/ea-apache24-mod-passenger-doc-%{version}/CHANGELOG
 
 %changelog
+* Tue Nov 17 2026 Cory McIntire <cory.mcintire@webpros.com> - 6.2.2-1
+- EA-13655: ea-passenger-src was updated from v6.2.1 to v6.2.2
+
 * Tue Oct 20 2026 Cory McIntire <cory.mcintire@webpros.com> - 6.2.1-1
 - EA-13602: ea-passenger-src was updated from v6.2.0 to v6.2.1
 
