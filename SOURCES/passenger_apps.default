@@ -13,6 +13,9 @@
         PassengerEnabled on
         PassengerBaseURI "[% data.base_uri %]"
         PassengerAppRoot "[% data.path %]"
+        [%- IF data.app_type %]
+        PassengerAppType [% data.app_type %]
+        [%- END %]
         PassengerAppGroupName "[% data.cpuser _ ' - ' _ data.name %]"
         [%- IF data.ruby %]
         PassengerRuby [% data.ruby %]
